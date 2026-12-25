@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ColorJoy</title>
+  <meta name="description" content="Privacy Policy for the ColorJoy kids coloring Android app." />
+  <style>
+    :root {
+      --bg: #f4fbff;
+      --surface: #ffffff;
+      --primary: #1a9ae0;
+      --primary-soft: #e6f6ff;
+      --accent: #ffd84d;
+      --ink: #162942;
+      --muted: #51657e;
+      --border: #d9eaf5;
+      --success-bg: #e7f8ee;
+      --success-ink: #19693b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, #29b3fb 0%, #168ed4 100%);
+      color: #ffffff;
+      padding: 48px 20px 44px;
+      text-align: center;
+    }
+
+    header .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    header p {
+      margin: 0 auto;
+      max-width: 640px;
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+
+    main {
+      max-width: 820px;
+      margin: -24px auto 56px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 30px;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 24px rgba(22, 41, 66, 0.05);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .meta-item {
+      background: var(--primary-soft);
+      border-radius: 14px;
+      padding: 12px 16px;
+    }
+
+    .meta-item span {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--ink);
+      margin-top: 2px;
+      word-break: break-word;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #243b55;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 22px;
+      color: #243b55;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight {
+      background: var(--success-bg);
+      color: var(--success-ink);
+      border-left: 4px solid #28a75e;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.95rem;
+    }
+
+    .notice {
+      background: #fff9db;
+      border-left: 4px solid #f0b400;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.95rem;
+      color: #5c4500;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary-soft);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover, a:focus {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 0 16px 40px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 22px 18px;
+      }
+
+      th, td {
+        padding: 8px 8px;
+        font-size: 0.88rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Google Play Privacy Policy</div>
+    <h1>ColorJoy Privacy Policy</h1>
+    <p>How ColorJoy protects your privacy and your family's information when using our kids coloring app.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span>Application Name</span>
+          <strong>ColorJoy</strong>
+        </div>
+        <div class="meta-item">
+          <span>Package Name</span>
+          <strong>com.aistudio.colorjoy.kxpvtr</strong>
+        </div>
+        <div class="meta-item">
+          <span>Effective Date</span>
+          <strong>December 25, 2026</strong>
+        </div>
+        <div class="meta-item">
+          <span>Contact Email</span>
+          <strong><a href="mailto:geniusmindrkt@gmail.com">geniusmindrkt@gmail.com</a></strong>
+        </div>
+      </div>
+      <div class="highlight">
+        <strong>Summary:</strong> ColorJoy does not require an account, does not collect names, emails, or personal profiles, and stores all drawings and settings locally on your device. Child-directed, G-rated banner ads are served via Google AdMob with the Advertising ID permission removed.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">1</span> Introduction</h2>
+      <p>
+        This Privacy Policy explains how <strong>ColorJoy</strong> ("we," "our," or "the App"), published by the developer reachable at
+        <a href="mailto:geniusmindrkt@gmail.com">geniusmindrkt@gmail.com</a>, handles information when you or your child use the ColorJoy Android application.
+      </p>
+      <p>
+        We are committed to protecting children's and families' privacy and complying with applicable privacy laws, including the Children's Online Privacy Protection Act (COPPA), the General Data Protection Regulation (GDPR / GDPR-K), and Google Play's Developer Program and Families Policies.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">2</span> Information We Collect Directly</h2>
+      <p>
+        <strong>We do not collect, store, or transmit any personal information directly to our own servers.</strong> ColorJoy has:
+      </p>
+      <ul>
+        <li>No user accounts, sign-in, or registration forms.</li>
+        <li>No collection of names, email addresses, phone numbers, home addresses, or payment details.</li>
+        <li>No access to camera, microphone, contacts, SMS, call logs, or precise/coarse location.</li>
+        <li>No cloud backup or external upload of user artwork.</li>
+        <li>No in-app purchases or subscriptions.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span> Data Stored Locally on Your Device</h2>
+      <p>
+        To provide core coloring and gallery features, ColorJoy saves the following data strictly on your device's internal app storage:
+      </p>
+      <ul>
+        <li><strong>Saved Artworks:</strong> Your colored drawings (PNG image files), artwork titles, associated coloring page identifiers, and save timestamps are stored locally using Android's internal storage and local SQLite (Room) database so you can view or continue coloring them later.</li>
+        <li><strong>App Preferences:</strong> Your sound mute setting (on/off) is stored locally using Android DataStore Preferences.</li>
+      </ul>
+      <p>
+        This local data never leaves your device unless you explicitly choose to save a picture to your Photos gallery or share it using another app.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">4</span> Saving &amp; Sharing Artwork</h2>
+      <p>
+        ColorJoy allows you to voluntarily export finished artwork to your device's Photos gallery or share it using the standard Android Share Sheet:
+      </p>
+      <ul>
+        <li><strong>Save to Photos:</strong> Uses Android's MediaStore API, which requires <em>no</em> broad storage permissions (we do not request access to your existing photos or videos).</li>
+        <li><strong>Share Artwork:</strong> Uses a temporary, read-only Android <code>FileProvider</code> URI so you can choose which app (e.g., messaging or email) receives the image. Sharing is initiated strictly by the user.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">5</span> Device Permissions</h2>
+      <p>ColorJoy follows the principle of least privilege and declares only the minimum permissions required:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>INTERNET</code></td>
+            <td>Required by Google AdMob to load banner advertisements.</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_NETWORK_STATE</code></td>
+            <td>Checks whether an internet connection is available before requesting banner ads.</td>
+          </tr>
+          <tr>
+            <td><code>com.google.android.gms.permission.AD_ID</code></td>
+            <td><strong>Explicitly removed</strong> from the app manifest (<code>tools:node="remove"</code>) to avoid accessing the Google Advertising ID.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top: 12px;">
+        ColorJoy does <strong>not</strong> request camera, microphone, location, contacts, or external storage read permissions.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">6</span> Third-Party Advertising (Google AdMob)</h2>
+      <p>
+        To keep all coloring pages and drawing tools free, ColorJoy uses <strong>Google AdMob</strong> (Google Mobile Ads SDK) to display <strong>Inline Adaptive Banner</strong> and <strong>Anchored Adaptive Banner</strong> advertisements only on the <strong>Pages</strong> and <strong>Gallery</strong> screens.
+      </p>
+      <ul>
+        <li>No advertisements are placed inside the coloring canvas (Studio screen).</li>
+        <li>No rewarded video ads or interstitial video ads are used in the App.</li>
+        <li>All advertisements are clearly labeled with an <strong>"Advertisement"</strong> tag and separated from buttons and artwork cards to prevent accidental taps.</li>
+      </ul>
+      <p>
+        We configure the Google Mobile Ads SDK globally before initialization for strict child-directed compliance:
+      </p>
+      <ul>
+        <li><strong>Tag for Child-Directed Treatment:</strong> Enabled (<code>TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE</code>).</li>
+        <li><strong>Tag for Users Under the Age of Consent:</strong> Enabled (<code>TAG_FOR_UNDER_AGE_OF_CONSENT_TRUE</code>).</li>
+        <li><strong>Maximum Ad Content Rating:</strong> General Audiences (<code>MAX_AD_CONTENT_RATING_G</code>).</li>
+        <li><strong>Advertising ID Permission:</strong> Removed from the app manifest.</li>
+      </ul>
+      <p>
+        When loading banner ads, Google AdMob may automatically process limited technical and contextual information (such as approximate device type, OS version, screen size, app version, IP address used for general/country-level delivery and fraud prevention, and non-personalized ad performance/diagnostic signals) in accordance with Google's privacy policies and child-directed treatment rules.
+      </p>
+      <p>Learn more about how Google handles data:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information From Sites or Apps That Use Our Services</a></li>
+        <li><a href="https://support.google.com/admob/answer/6223431" target="_blank" rel="noopener noreferrer">Google AdMob — Families &amp; Child-Directed Treatment</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">7</span> Children's Privacy</h2>
+      <p>
+        ColorJoy is designed as a family-friendly coloring app suitable for children. We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your country). Because ColorJoy has no accounts, chat, social features, or direct data collection, children can draw and save artwork locally without submitting personal information.
+      </p>
+      <p>
+        Advertising within the App is strictly limited to child-directed, non-personalized, G-rated banner ads served through Google AdMob in compliance with COPPA, GDPR-K, and Google Play's Families Ads Program requirements.
+      </p>
+      <p>
+        If you are a parent or guardian and have questions about this policy or believe any personal information was inadvertently shared, please contact us at
+        <a href="mailto:geniusmindrkt@gmail.com">geniusmindrkt@gmail.com</a> and we will respond promptly.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">8</span> Data Retention &amp; Deletion</h2>
+      <p>
+        Because ColorJoy stores your drawings and preferences only on your device, you have full control over your data at all times:
+      </p>
+      <ul>
+        <li><strong>Delete individual artworks:</strong> Open the <strong>Gallery</strong> tab, tap a drawing, and tap the Delete icon.</li>
+        <li><strong>Delete all local app data:</strong> Go to your device's <em>Settings &gt; Apps &gt; ColorJoy &gt; Storage &gt; Clear Storage / Clear Data</em>, or simply uninstall the App.</li>
+        <li><strong>Exported photos:</strong> Copies you voluntarily saved to your device's Photos gallery can be deleted directly in your Photos app.</li>
+      </ul>
+      <p>
+        We do not maintain remote user databases, so there is no server-side personal account data to request deletion of.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">9</span> Data Security</h2>
+      <p>
+        All saved artwork and preferences remain inside Android's sandboxed app storage, protected by your device's operating system security. Network communication performed by the Google Mobile Ads SDK uses encrypted HTTPS/TLS connections.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">10</span> Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if we add new features or if legal or Google Play requirements change. Any updates will be posted on this page with an updated <strong>Effective Date</strong> at the top. We encourage parents and users to review this page periodically.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">11</span> Contact Us</h2>
+      <p>
+        If you have any questions, suggestions, or privacy concerns regarding ColorJoy, please contact us at:
+      </p>
+      <ul>
+        <li><strong>App:</strong> ColorJoy (<code>com.aistudio.colorjoy.kxpvtr</code>)</li>
+        <li><strong>Email:</strong> <a href="mailto:geniusmindrkt@gmail.com">geniusmindrkt@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 ColorJoy. All rights reserved.
+  </footer>
+</body>
+</html>
